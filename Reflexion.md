@@ -1,1 +1,3 @@
 # Reflexion
+
+Wir hatten uns zu Beginn des Projektes schwer getan, dafür gab es gleich mehrere Gründe. Nils hatte einen Teil des Unterrichtes verpasst, wodurch er einen Teil der Kenntnisse dieses Moduls nicht hatte, des weiteren hat bei Nils die DB anfangs nicht richtig funktioniert, wodurch die Autos nicht geladen wurden. Danach fehlte Nils nochmal aus dem Grund, dass er krank war. All diese Rückschläge machten es schwer zwischen uns zu Kommunizieren und uns über das Projekt auszutauschen. Jedoch haben wir in der letzten 2 Wochen des Projektes nochmals gas gegeben und es trotz allem beinahe fertig geschafft. Wir finden es jedoch ein wenig schade, dass uns nicht genügend Zeit geblieben ist, die Website zu designen und anschaulicher darzustellen.
