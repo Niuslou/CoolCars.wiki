@@ -22,5 +22,6 @@ cars.sort((a, b) => a.horsePower - b.horsePower);
 ```
 Hier verwenden wir Lambda Ausdrücke um mehrere Argumente zu vergleichen.
 
-![Kompetenzstufe Screenshot 2](https://github.com/user-attachments/assets/94187371-3ad7-4d8f-b9cb-2d1b5dc208c7)
+![Kompetenzstufe Screenshot 3](https://github.com/user-attachments/assets/7afd9ba2-40b6-4b07-ac55-820301a33e8e)
 
+Wir schätzen uns hier auf Stufe C4F oder C4E ein.
