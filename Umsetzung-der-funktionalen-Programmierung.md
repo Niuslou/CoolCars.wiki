@@ -1,0 +1,1 @@
+# Umsetzung der funktionalen Programmierung
